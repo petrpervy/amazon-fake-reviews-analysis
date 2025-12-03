@@ -49,7 +49,7 @@ The dataset contains Amazon product reviews with the following features:
 ## Files
 
 - `Project_2_Gleb_Romanov (1).ipynb` - Main analysis notebook
-- `reviews (1).csv` - Dataset (not included in repo due to size)
+- `reviews (1).csv` - Dataset (not included in repo due to file size limits)
 
 ## Requirements
 
