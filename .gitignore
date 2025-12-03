@@ -18,10 +18,10 @@ venv/
 ENV/
 .venv
 
-# Data files (optional - uncomment if you don't want to track large CSV files)
-# *.csv
-# *.xlsx
-# *.parquet
+# Data files (excluded due to size)
+*.csv
+*.xlsx
+*.parquet
 
 # IDE
 .vscode/
